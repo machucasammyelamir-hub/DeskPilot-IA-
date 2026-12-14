@@ -1,0 +1,22 @@
+
+{
+  "name": "deskpilot-ai",
+  "version": "2.0.0",
+  "description": "DeskPilot AI - Productivity Workspace",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.deskpilot.ai",
+    "productName": "DeskPilot AI",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

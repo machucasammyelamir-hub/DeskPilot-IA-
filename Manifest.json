@@ -1,0 +1,11 @@
+
+{
+  "name": "DeskPilot AI",
+  "short_name": "DeskPilot",
+  "description": "Tu espacio de productividad",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": []
+}
